@@ -1,6 +1,6 @@
 [
     {
-        "version": "25i7-25.0.5.1-ea.01",
+        "version": "25i7-25.0.5.1-ea.02",
         "latest": true,
         "download_base_url": "https://github.com/graalvm/oracle-graalvm-ea-builds/releases/download/jdk-25i7-25.0.5.1-ea.02/",
         "files": [
